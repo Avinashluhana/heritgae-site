@@ -5,9 +5,7 @@ const IMAGES = [
   '/images/IMG_8059.jpg',
   '/images/IMG_8399.jpg',
   '/images/IMG_8269.jpg',
-  '/images/IMG_8276.jpg',
   '/images/WhatsApp Image 2026-12-18 at 23.11.23.jpeg',
-  '/images/WhatsApp Image 2026-12-18 at 23.12.00.jpeg',
 ];
 
 const PARAGRAPHS = [
