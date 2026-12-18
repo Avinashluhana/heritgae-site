@@ -12,6 +12,7 @@ const NAV_LINKS = [
   { to: '/map', label: 'Explore Map' },
   { to: '/volunteer', label: 'Volunteer' },
   { to: '/donate', label: 'Donate' },
+  { to: '/living-heritage', label: 'Living Heritage Beyond Borders' },
 ];
 
 export default function Navbar() {

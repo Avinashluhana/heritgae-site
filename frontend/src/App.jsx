@@ -14,6 +14,7 @@ import Stories from './pages/Stories';
 import HeritageWalks from './pages/HeritageWalks';
 import Volunteer from './pages/Volunteer';
 import Donate from './pages/Donate';
+import LivingHeritage from './pages/LivingHeritage';
 
 export default function App() {
   return (
@@ -30,6 +31,7 @@ export default function App() {
               <Route path="/map" element={<MapPage />} />
               <Route path="/volunteer" element={<Volunteer />} />
               <Route path="/donate" element={<Donate />} />
+              <Route path="/living-heritage" element={<LivingHeritage />} />
               <Route path="/admin/login" element={<AdminLogin />} />
               <Route path="/admin" element={<ProtectedRoute><AdminDashboard /></ProtectedRoute>} />
             </Routes>
